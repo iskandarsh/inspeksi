@@ -1,0 +1,23 @@
+{
+"version": "1.0",
+"lang" : "en",
+"name" : "Djallaluddin Inspection App",
+"scope" : "https://inspeksi.historidho.my.id/apps",
+"display" : "fullscreen",
+"start_url" : "https://inspeksi.historidho.my.id/apps",
+"short_name" : "Djallaluddin Inspection App",
+"description" : "",
+"orientation" : "portrait",
+"background_color": "#000000",
+"theme_color": "#000000",
+"generated" : "false",
+  "icons": [
+    
+    {
+      "src": "app-icon.png",
+      "sizes": "128x128",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
